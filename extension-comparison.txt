@@ -1,0 +1,1 @@
+The Python and Java extensions help developers write and run programs easily. Prettier automatically formats code and makes it easier to read. GitLens helps track code changes and shows who modified the code. Live Share allows multiple developers to work together on the same project in real time. These extensions improve productivity, make coding easier, and support teamwork.
